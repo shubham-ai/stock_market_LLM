@@ -1,0 +1,41 @@
+openai<1.0
+python-dotenv
+urllib3<2.0
+
+# LangChain and LangGraph core components (Python 3.7 compatible versions)
+# WARNING: Python 3.7 is end-of-life. Many modern packages require Python 3.8+ or 3.9+
+# langchain 0.0.27+ requires Python 3.9+, langgraph requires Python 3.8.1+
+langchain==0.0.26
+# langgraph - NOT AVAILABLE for Python 3.7, requires Python 3.8.1+
+# langchain-openai - NOT AVAILABLE for Python 3.7
+# langchain-community - NOT AVAILABLE for Python 3.7
+
+# Fix for Python 3.7 compatibility - pin sqlalchemy to avoid greenlet build issues
+# For Python 3.7, install greenlet<2.0 first: pip install "greenlet<2.0" --no-build-isolation
+sqlalchemy<2.0
+
+# Foundational libraries for data and LLMs
+pydantic<2.0
+rich
+typing-extensions>=4.0.0
+
+# Data retrieval and analysis tools
+yfinance
+finnhub-python
+stockstats
+pandas<2.0
+requests
+
+# Web search tool provider
+tavily-python
+
+# Vector store for memory
+# chromadb - NOT AVAILABLE for Python 3.7 (requires Python 3.8+)
+# chromadb has dependency issues with tokenizers on Python 3.7
+
+# Web scraping (often a dependency of other tools)
+beautifulsoup4
+
+# For notebook-specific functionality and visualization
+ipython
+pygraphviz
